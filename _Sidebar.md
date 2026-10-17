@@ -1,6 +1,7 @@
 # Table of Contents
 
 * Changelogs
+  * [v1.6.0](v1.6.0-Update-Changelog)
   * [v1.5.2](v1.5.2-Update-Changelog)
   * [v1.5.1](v1.5.1-Update-Changelog)
   * [v1.5.0](v1.5.0-Update-Changelog)
